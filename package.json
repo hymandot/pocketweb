@@ -1,0 +1,23 @@
+{
+  "name": "pocketweb",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config vite.config.js",
+    "build": "tsc --noEmit && vite build --config vite.config.js && node tools/offline.mjs",
+    "lint": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test --experimental-test-isolation=none tests/*.test.mjs",
+    "test:e2e": "node --test tests/*.e2e.mjs",
+    "bench": "node --experimental-strip-types tools/benchmark.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.2.8",
+    "@fontsource-variable/newsreader": "5.2.10"
+  },
+  "devDependencies": {
+    "playwright-core": "1.58.2",
+    "typescript": "5.9.3",
+    "vite": "6.4.1"
+  }
+}

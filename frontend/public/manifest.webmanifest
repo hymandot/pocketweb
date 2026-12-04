@@ -1,0 +1,10 @@
+{
+  "name": "PocketWeb",
+  "short_name": "PocketWeb",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f5ed",
+  "theme_color": "#993b2c",
+  "icons": [{ "src": "/mark.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

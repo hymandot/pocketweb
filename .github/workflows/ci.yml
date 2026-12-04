@@ -1,0 +1,34 @@
+name: PocketWeb CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: rustup show
+      - run: make dependencies
+      - run: make build
+      - run: make lint
+      - run: make test
+      - name: Browser workflows and installable package
+        run: |
+          target/release/pocketweb > /tmp/pocketweb-server.log 2>&1 &
+          pocketweb_pid=$!
+          trap 'kill "$pocketweb_pid" 2>/dev/null || true' EXIT
+          curl --retry 10 --retry-connrefused --fail http://127.0.0.1:4317/api/health
+          npm run test:e2e
+          make package
+          dpkg-deb --info release/*.deb
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pocketweb-linux
+          path: release/*.deb

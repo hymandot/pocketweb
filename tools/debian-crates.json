@@ -1,0 +1,1122 @@
+[
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-addr2line/librust-addr2line-dev_0.24.2-2_amd64.deb",
+    "sha256": "ee74b79c95f80c1f75ca0e730ca4c5b4f50da32209435cc51a9372f2b55ed326",
+    "crates": [
+      "addr2line-0.24.2"
+    ],
+    "snapshotId": "60e7144610c7fbb6bd6f7fb41ce47d7f269c8e29"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-adler/librust-adler-dev_1.0.2-2%2bb2_amd64.deb",
+    "sha256": "132ab996e39b18a89d4e850ad8c74fd91abbf6cceadb5ecf3c463f6987921b60",
+    "crates": [
+      "adler-1.0.2"
+    ],
+    "snapshotId": "194b145090c4c55f3d9a0dd8f9ed2b53c72dca3f"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-ahash/librust-ahash-dev_0.8.11-9_all.deb",
+    "sha256": "43ea647ddd38e1e8687f5cdd8f872a7e83104f82e3fdce944e9f112483fc88e4",
+    "crates": [
+      "ahash-0.8.11"
+    ],
+    "snapshotId": "3fa6222505e137d935cb700fc81dfacf3946f86b"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-async-trait/librust-async-trait-dev_0.1.83-1_amd64.deb",
+    "sha256": "81d55373e5230cf7964f81916d3844ae34af55b7e84121638e7ea10b276d22ae",
+    "crates": [
+      "async-trait-0.1.83"
+    ],
+    "snapshotId": "e89541052b6648b607cb0815940f490163933b0d"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-autocfg/librust-autocfg-dev_1.1.0-1%2bb2_amd64.deb",
+    "sha256": "4030a14590a15e9b89282510ba79172625e925fc40021aac94fa6e1292ed6deb",
+    "crates": [
+      "autocfg-1.1.0"
+    ],
+    "snapshotId": "8f37a4bca3e46fb477dbe3b94e79c6b970cac88c"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-axum/librust-axum-core-dev_0.4.5%2b0.7.9-13_all.deb",
+    "sha256": "410733bd75702fadaf1e6f38c03a6003e9b2c6d0102c98ce7521fdd4470b7a74",
+    "crates": [
+      "axum-core-0.4.5"
+    ],
+    "snapshotId": "34d19a2fd9a2f25a3d7f1e7cdd73218897db4016"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-axum/librust-axum-dev_0.7.9-13_all.deb",
+    "sha256": "54766c185060e2ed05437555e5158835f56aa6cd00cae884727fd6915e3e9c22",
+    "crates": [
+      "axum-0.7.9"
+    ],
+    "snapshotId": "ceda855261c70f27b6829f9fad442943a9ca586c"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-backtrace/librust-backtrace-dev_0.3.74-3_amd64.deb",
+    "sha256": "5f9fe50b5b2feed078434b2b6747f4439c510a5366dddd78065a7b4b6832b786",
+    "crates": [
+      "backtrace-0.3.74"
+    ],
+    "snapshotId": "24fad760e4f2667f395e8fb85fec7f4a1e683470"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-base64/librust-base64-dev_0.22.1-1_amd64.deb",
+    "sha256": "daf0379fbad693e7b7663293baeab6ea98a9ce62830e7c780c59c096451f2c2d",
+    "crates": [
+      "base64-0.22.1"
+    ],
+    "snapshotId": "6ae749387aa79f2d83b0f3c2994862f653d19d8a"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-bitflags/librust-bitflags-dev_2.8.0-1_amd64.deb",
+    "sha256": "17e80c4df904141bab83edfff2150b853f35f921236ca428722305683d72d971",
+    "crates": [
+      "bitflags-2.8.0"
+    ],
+    "snapshotId": "09a6f58c3823dfb786f750391b7bbd073444eeda"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-block-buffer/librust-block-buffer-dev_0.10.4-1_amd64.deb",
+    "sha256": "97b75f5fcd687dd1fd10d73b3710dbfd4bb3061d17bc282b148627942f0be948",
+    "crates": [
+      "block-buffer-0.10.4"
+    ],
+    "snapshotId": "e94bf04b1c4427abe021ee4b879b606474e379d2"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-byteorder/librust-byteorder-dev_1.5.0-1%2bb2_amd64.deb",
+    "sha256": "dd7f73d2d89f2e2353b720cdead772a83b0488969e491ca5d6efcdfe69fd4454",
+    "crates": [
+      "byteorder-1.5.0"
+    ],
+    "snapshotId": "1a7d1586973981c2479e66b45bd7ae330bdb4a15"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-bytes/librust-bytes-dev_1.9.0-1_amd64.deb",
+    "sha256": "158ca8eaa2c2462b8415a04ffe9efe279b5aeca12b6864af3ce6ff9677fc4104",
+    "crates": [
+      "bytes-1.9.0"
+    ],
+    "snapshotId": "d2a9278e43e8c1f6839e89591d2361abb1e03fd8"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-cc/librust-cc-dev_1.2.19-1_amd64.deb",
+    "sha256": "4f03624faad1e0a87a7ad138d7d9127ec312fab4fe39563fef48c377424a7405",
+    "crates": [
+      "cc-1.2.19"
+    ],
+    "snapshotId": "b9d4e90e8b1a823f31323cf420e92ba852595cf9"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-cfg-if/librust-cfg-if-dev_1.0.0-1%2bb2_amd64.deb",
+    "sha256": "11e7fb67741e2edd0e72df2b279e90f3260bb20f0ed1def2ad4bbcf59d2d5cd9",
+    "crates": [
+      "cfg-if-1.0.0"
+    ],
+    "snapshotId": "71457c2537b9406a2fbe46ee3c3e313d061d657e"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-cpufeatures/librust-cpufeatures-dev_0.2.16-1_amd64.deb",
+    "sha256": "259d5526252a5191b396ccaa861203791cbee296a3ceb15e105c5001fb03d60d",
+    "crates": [
+      "cpufeatures-0.2.16"
+    ],
+    "snapshotId": "7d15722adcaf5130e51969c6121427604a8c3010"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-crypto-common/librust-crypto-common-dev_0.1.6-1%2bb2_amd64.deb",
+    "sha256": "0baae0a0794134eae78e8733868725a7acbedcd8fbaeb82e8d5e506f9e25cbd3",
+    "crates": [
+      "crypto-common-0.1.6"
+    ],
+    "snapshotId": "4ffc9427e5a81d98d1a7a5d034e4a7503235eaa5"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-cssparser/librust-cssparser-dev_0.31.2-2%2bb2_amd64.deb",
+    "sha256": "5f79276b570bacbf3f23cd45a719ab256737e39d83a42d3da1b3f5b534f0f334",
+    "crates": [
+      "cssparser-0.31.2"
+    ],
+    "snapshotId": "96ecc266a88324171753bbf576b68b435f5b2f8b"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-cssparser-macros/librust-cssparser-macros-dev_0.6.1-1%2bb2_amd64.deb",
+    "sha256": "211cca6e87ff2a85966e46cc4a8b1b361d0b4c12f4e7d2232418bbf50a7c334d",
+    "crates": [
+      "cssparser-macros-0.6.1"
+    ],
+    "snapshotId": "cc68a5f062028e27379790327839196805630446"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-derive-more-0.99/librust-derive-more-0.99-dev_0.99.18-2_amd64.deb",
+    "sha256": "7cb1efb44758ee39e9525dfa0db00fc4a9ef950d4e2bc12c9b800ec26d33357e",
+    "crates": [
+      "derive_more-0.99.18"
+    ],
+    "snapshotId": "b4ceb3047dfaa589a5d76cbd034b1b554299a318"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-digest/librust-digest-dev_0.10.7-2%2bb2_amd64.deb",
+    "sha256": "3a2445f942b57b26f6d12ca11674e80fdeee4657c143420ac5e7171727b603d5",
+    "crates": [
+      "digest-0.10.7"
+    ],
+    "snapshotId": "b740d3f1031feb8a3727618c8e9d9d425317488a"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-dtoa/librust-dtoa-dev_1.0.9-1%2bb2_amd64.deb",
+    "sha256": "e03e5c560ed1609f1492b2a595e58b7187795af3a491d49f5508353ca2cbc2cf",
+    "crates": [
+      "dtoa-1.0.9"
+    ],
+    "snapshotId": "3cfed3476a8ef79d5416fa3a67dbe71fabdce8d1"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-dtoa-short/librust-dtoa-short-dev_0.3.5-1_amd64.deb",
+    "sha256": "dea25c6a5b40b859b212a7a9d2885b6e65c96f0e1079bbc1fa0107718fa21b6a",
+    "crates": [
+      "dtoa-short-0.3.5"
+    ],
+    "snapshotId": "11694ee3e31519591b6186cc6251b21650dacf2e"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-ego-tree/librust-ego-tree-dev_0.6.2-1%2bb2_amd64.deb",
+    "sha256": "130bd768651457de80ee75f628fe8e7f3c63e3efc6163cb6d9f139038f80a996",
+    "crates": [
+      "ego-tree-0.6.2"
+    ],
+    "snapshotId": "e7bb3007b500b0ca5048453370efbb4134b78599"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-fnv/librust-fnv-dev_1.0.7-1%2bb1_amd64.deb",
+    "sha256": "bebdd8c79f9642ef2cdbc37f965d6a23ee237fbdc97080b1d7bfb0b1d522d05f",
+    "crates": [
+      "fnv-1.0.7"
+    ],
+    "snapshotId": "2b6df716baee52c9281fa5cd291010b15488517a"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-form-urlencoded/librust-form-urlencoded-dev_1.2.1-1%2bb2_amd64.deb",
+    "sha256": "4d2596b1abb46614cad05d4479fa3462182b98b5ecafa792bff4ac59b313e934",
+    "crates": [
+      "form_urlencoded-1.2.1"
+    ],
+    "snapshotId": "064d55b380290e4462131d27ed33b090c0267c47"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-futf/librust-futf-dev_0.1.5-1%2bb2_amd64.deb",
+    "sha256": "5ad8265de86242390f8481c62fecec5c81acc68f9be3c3bc59af86a64a7d158c",
+    "crates": [
+      "futf-0.1.5"
+    ],
+    "snapshotId": "dcf91f8b2653ee470bd9ab08a9a38702f124fb89"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-futures-channel/librust-futures-channel-dev_0.3.31-1_amd64.deb",
+    "sha256": "6861d5b03387462d87610feaa5142c2c0be4f9079ed84c9b485b4cb428a80341",
+    "crates": [
+      "futures-channel-0.3.31"
+    ],
+    "snapshotId": "5c0413ab285249d849230ef5d925571f50ca34cb"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-futures-core/librust-futures-core-dev_0.3.31-1_amd64.deb",
+    "sha256": "fca1592f7f3e5ba5198b8169e50846441c332382e1bca7f1958fe3b3fd07b37a",
+    "crates": [
+      "futures-core-0.3.31"
+    ],
+    "snapshotId": "710bf2108592ff6f604e2549da2adbc3848be778"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-futures-sink/librust-futures-sink-dev_0.3.31-1_amd64.deb",
+    "sha256": "486527723b1ca6a59290c66332542eb93d708ba7bbc55b96ea1536cfb3e6ed26",
+    "crates": [
+      "futures-sink-0.3.31"
+    ],
+    "snapshotId": "907da4ed50c00c930938946f0329abbd23ce43f3"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-futures-task/librust-futures-task-dev_0.3.31-3_amd64.deb",
+    "sha256": "ea07163601218b7907fe527b46281aebf0f4ea8ce9318c9cf9b81c7c0ae14aba",
+    "crates": [
+      "futures-task-0.3.31"
+    ],
+    "snapshotId": "3bef9119306b3dc57b32e198d931362a5729bd28"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-futures-util/librust-futures-util-dev_0.3.31-1_amd64.deb",
+    "sha256": "7c335b5a7e448fe3328e3d7c3a11152d58fe76e0b31ef8ce2391b3248d679939",
+    "crates": [
+      "futures-util-0.3.31"
+    ],
+    "snapshotId": "844827074360181febbec9c9dca8d2d5271a2707"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-fxhash/librust-fxhash-dev_0.2.1-1%2bb1_amd64.deb",
+    "sha256": "0d4461d1460beece1e168e994b731cc1b356a4890fa66059e71f5eefd17b6f24",
+    "crates": [
+      "fxhash-0.2.1"
+    ],
+    "snapshotId": "b433dad0de5258d7416371dab829e63179101476"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-generic-array/librust-generic-array-dev_0.14.7-1%2bb2_amd64.deb",
+    "sha256": "914a7ec735d30c31392a2b80c230fe40a9588f9baf6debc0f33a258bbd826f08",
+    "crates": [
+      "generic-array-0.14.7"
+    ],
+    "snapshotId": "7ec55a98f9fc457750ffd55c9b37f5408402faf2"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-getopts/librust-getopts-dev_0.2.21-4%2bb2_amd64.deb",
+    "sha256": "adac624083b26b253718a05d3c90760c2123cee5cb8cf8e1c29237e9a5f4d588",
+    "crates": [
+      "getopts-0.2.21"
+    ],
+    "snapshotId": "ab6058c74b9f852a86ee15fc3ce937cb3a1335ec"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-getrandom/librust-getrandom-dev_0.2.15-1_amd64.deb",
+    "sha256": "560078fc11fed0fc30196c33754bfefd14756b480c489cc823f69ee61a9bd6d4",
+    "crates": [
+      "getrandom-0.2.15"
+    ],
+    "snapshotId": "bc9f7e607838f3c1e1da15990057257080379661"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-gimli/librust-gimli-dev_0.31.1-2_amd64.deb",
+    "sha256": "ee89d3e53ba05e4843862ba6349b27cafe9da2bcbffa4f9196ab15614ee8901a",
+    "crates": [
+      "gimli-0.31.1"
+    ],
+    "snapshotId": "71f9f93d7486471ed15da8562251ba9f264c1fad"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-html5ever/librust-html5ever-dev_0.27.0-1_amd64.deb",
+    "sha256": "6e2f07f92d80f989be0a8e9465de9da2ed998827cda4fd26832932857e569431",
+    "crates": [
+      "html5ever-0.27.0"
+    ],
+    "snapshotId": "f955b6ed5fc258a46f5d43b629e42555cc492a5b"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-http-body/librust-http-body-dev_1.0.1-1_amd64.deb",
+    "sha256": "c9ebbc0f42c0689274bf3c2b5e90bb957d0686d058924ff1a4b9096d2507b9df",
+    "crates": [
+      "http-body-1.0.1"
+    ],
+    "snapshotId": "9500bf427eca5177554bc36ebbb7f2412483c36e"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-http-body-util/librust-http-body-util-dev_0.1.2-1_amd64.deb",
+    "sha256": "fae906d22ee9e6b2e8c69f9d5e2e5693f6a66074ab473b1f67e894f9f7bcd13e",
+    "crates": [
+      "http-body-util-0.1.2"
+    ],
+    "snapshotId": "fd4b6fb3aca35bc88be17b2f7445087e35f8c5d3"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-http/librust-http-dev_1.2.0-1_amd64.deb",
+    "sha256": "9a4bc6dba4d30a575e1e54cd0aa2e798963f636b5194366dc529fd346b0de645",
+    "crates": [
+      "http-1.2.0"
+    ],
+    "snapshotId": "c193c45b573468b984735a3697ac0f594b606841"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-httparse/librust-httparse-dev_1.8.0-1%2bb2_amd64.deb",
+    "sha256": "e33be401814800ee14ce5a1f403bf3def44b45e83520e27af2a93ae9731e8170",
+    "crates": [
+      "httparse-1.8.0"
+    ],
+    "snapshotId": "b35143873ca7be7dce50484784645726fbc05b15"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-httpdate/librust-httpdate-dev_1.0.2-1%2bb2_amd64.deb",
+    "sha256": "c902945c0487957c873a1f7085b1f38b31f06ed499dbb1687d14dcb9a6293401",
+    "crates": [
+      "httpdate-1.0.2"
+    ],
+    "snapshotId": "b78df70bdbbe22a8b676104ed166b493e2e30d0b"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-hyper/librust-hyper-dev_1.5.2-1_amd64.deb",
+    "sha256": "363ee99131450013a7332dbf8aad254789f5e9e4032ecab3075b9ed63a9820c7",
+    "crates": [
+      "hyper-1.5.2"
+    ],
+    "snapshotId": "5dec1d8e3ac64c61a4a3f501a33b2b6913a5b030"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-hyper-rustls/librust-hyper-rustls-dev_0.27.5-2_all.deb",
+    "sha256": "974e2bc098a7461137cd3a779e532021777641d212577954df2c545cca9a51b8",
+    "crates": [
+      "hyper-rustls-0.27.5"
+    ],
+    "snapshotId": "96d06a9d098d5d10a01f96bcea2c97b07091e758"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-hyper-util/librust-hyper-util-dev_0.1.10-1_amd64.deb",
+    "sha256": "8ac0983e01517ce61093a8c8e0ae6af57c9538a0546354b0189592c88fd6217d",
+    "crates": [
+      "hyper-util-0.1.10"
+    ],
+    "snapshotId": "36b6b4cec84aed5f26d36248e2d59a11d2a24923"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-idna-adapter/librust-idna-adapter-dev_1.1.0-1%2bb2_amd64.deb",
+    "sha256": "fdcbdd8b38f111cafd7733b372a9069bce7a788f88f7da19dd30af918e538613",
+    "crates": [
+      "idna_adapter-1.1.0"
+    ],
+    "snapshotId": "1ab10fdda1aff6cb838c0a9a1ad754ff1261c7f1"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-idna/librust-idna-dev_1.0.3-2_amd64.deb",
+    "sha256": "56d917fae30cc8f8f4256c19c0cc25e4d0b8500ba16e02292b5c2465955584a2",
+    "crates": [
+      "idna-1.0.3"
+    ],
+    "snapshotId": "7e14886f48ab3b1910dddaa1ab70859160471b24"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-idna-mapping/librust-idna-mapping-dev_1.0.0-1%2bb1_amd64.deb",
+    "sha256": "dfe000c09d891b3a09a5f59d5c07a4cb0513d34f9299ddf2ee81a858efca9061",
+    "crates": [
+      "idna_mapping-1.0.0"
+    ],
+    "snapshotId": "9b73d22a8842a9a35b7b6b6c0ec4c1916e2ce6c4"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-include-dir/librust-include-dir-dev_0.7.3-1%2bb2_amd64.deb",
+    "sha256": "d2b0dc04603c207d337b4fee813c0bfe4b90ccfa189a0efa8a9f203dd8c3454a",
+    "crates": [
+      "include_dir-0.7.3"
+    ],
+    "snapshotId": "a580ac44bbdcbebaba09a07cc18ad0d002ce221a"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-include-dir-macros/librust-include-dir-macros-dev_0.7.3-1%2bb2_amd64.deb",
+    "sha256": "b6a613aa4f85573ed934f61a3d7e2b6519336d62bdf8d1217db64b6d8a015d59",
+    "crates": [
+      "include_dir_macros-0.7.3"
+    ],
+    "snapshotId": "73dbb02d4a832b77e56c87ae686f42175b382342"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-ipnet/librust-ipnet-dev_2.11.0-1_amd64.deb",
+    "sha256": "511cd4ea6ea3ca39fa04f39e8d70345e569ea6170a4f60e7c5fa8cb10c13413e",
+    "crates": [
+      "ipnet-2.11.0"
+    ],
+    "snapshotId": "4bf81c8f7940f20f020f0b43cc6fe3f474185e05"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-itoa/librust-itoa-dev_1.0.14-1_amd64.deb",
+    "sha256": "a4163899be891473d6cb38f0c141242f5dee93c050f31be42fab6ad225c176c8",
+    "crates": [
+      "itoa-1.0.14"
+    ],
+    "snapshotId": "5e6b921c7a83bc82286034dfe0d9b05990238f90"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-libc/librust-libc-dev_0.2.169-1_amd64.deb",
+    "sha256": "00769b8df5eba68c45a86523b679dccbd9046123b551288133a72220f831f4d0",
+    "crates": [
+      "libc-0.2.169"
+    ],
+    "snapshotId": "82826bd8522ae0f52238b0c2bfaf4037fca08b98"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-lock-api/librust-lock-api-dev_0.4.12-1_amd64.deb",
+    "sha256": "8f20c7894e6d6665c30cbb5fe3ab761baf92696ea2773c4ee5f89921f3ec4bf7",
+    "crates": [
+      "lock_api-0.4.12"
+    ],
+    "snapshotId": "5fee46171e83da5864cdd8aa03949be803b61711"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-log/librust-log-dev_0.4.26-1_amd64.deb",
+    "sha256": "451d3adfa4243e8b1784e4e7726b56fa466d95a0f4ac6ce27840ac4012af727c",
+    "crates": [
+      "log-0.4.26"
+    ],
+    "snapshotId": "d960269f0cb3954db7f0690d2f0521487247d76e"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-mac/librust-mac-dev_0.1.1-1%2bb2_amd64.deb",
+    "sha256": "dec3f3ba7f4108359e2eaace1e3a89e27437cd2b30fb57963d251e3f54a7ab5c",
+    "crates": [
+      "mac-0.1.1"
+    ],
+    "snapshotId": "acd8967d08a688aec8395d5c95cf6869ab580cba"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-markup5ever/librust-markup5ever-dev_0.12.1-1_amd64.deb",
+    "sha256": "14b844afb1bdaaf4e0fdb28a7a1abd7b241caf1697050041e407e2c880f7ce58",
+    "crates": [
+      "markup5ever-0.12.1"
+    ],
+    "snapshotId": "1e701bb0276f473d7f68fca21cbc53c20bb20fd5"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-matchit/librust-matchit-dev_0.7.3-2%2bb2_amd64.deb",
+    "sha256": "701e688e58bb9fe50a718c5e596ed1248d24c4eeea885d3f949ec2f50df3d85c",
+    "crates": [
+      "matchit-0.7.3"
+    ],
+    "snapshotId": "33f87974c9868efe2ca2ae2d66c158bc09c439ca"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-memchr/librust-memchr-dev_2.7.4-1_amd64.deb",
+    "sha256": "ac11a7479b256ec5a396c9efe8c8d1c7273b880b68e72b8ddd73618741f1a7fd",
+    "crates": [
+      "memchr-2.7.4"
+    ],
+    "snapshotId": "0c487862d54dc415420d8372164d97747a33836e"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-mime/librust-mime-dev_0.3.17-1_amd64.deb",
+    "sha256": "e5c635255d7c17facbc2247a07fe1c15f7d3d800501b386ef04fae17b691e922",
+    "crates": [
+      "mime-0.3.17"
+    ],
+    "snapshotId": "70a5db247fc2fd8e3b53466a71d931c43bbfb5a1"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-miniz-oxide/librust-miniz-oxide-dev_0.7.1-2_amd64.deb",
+    "sha256": "14eddcc98ccefa450aa83519bc5d7abe3a280790b2601a5b4295bf0547956463",
+    "crates": [
+      "miniz_oxide-0.7.1"
+    ],
+    "snapshotId": "6da9910dbc0a7bb93876daafd496fcdefbd0a2b4"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-mio/librust-mio-dev_1.0.2-3_amd64.deb",
+    "sha256": "2113b9fc4faff08778d2c2ddd4d00594b016541bec41e23aa817f049a5fb1395",
+    "crates": [
+      "mio-1.0.2"
+    ],
+    "snapshotId": "20b1e82a019c235d19b98228d36ce032105350f0"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-new-debug-unreachable/librust-new-debug-unreachable-dev_1.0.4-1%2bb2_amd64.deb",
+    "sha256": "6abb3786664ee483c67a40da9776531afbb300489980913de295a36d1055b115",
+    "crates": [
+      "new_debug_unreachable-1.0.4"
+    ],
+    "snapshotId": "191210b76c8b108350a8dab573c0d4729638fce8"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-object/librust-object-dev_0.36.5-2_amd64.deb",
+    "sha256": "d84cc00c7178421a527ce3834a8369e2dd0910b8a14738819b0ffd385b225b6e",
+    "crates": [
+      "object-0.36.5"
+    ],
+    "snapshotId": "33ce1669ed6906d818c8aca0ea789cbd445371de"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-once-cell/librust-once-cell-dev_1.20.2-1_amd64.deb",
+    "sha256": "18d883a4c6a0e523cb01290d1662a3b04b52d59b6e43b9799b3c20be8b4f6985",
+    "crates": [
+      "once_cell-1.20.2"
+    ],
+    "snapshotId": "411420043a916d6221482ad772f002762a81056e"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-openssl-probe/librust-openssl-probe-dev_0.1.2-1%2bb2_amd64.deb",
+    "sha256": "5ebc8b0b85d1a138e17f92c93c3dc4972e066135e6ba128fa9438b7e29ec72e5",
+    "crates": [
+      "openssl-probe-0.1.2"
+    ],
+    "snapshotId": "b4a44b27e89e43f6aade41456700f6f8614952b3"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-parking-lot-core/librust-parking-lot-core-dev_0.9.10-1_amd64.deb",
+    "sha256": "bd8777dfcbd1082412e34f85a3e0d80461e0110e1c346b02b2ad5ef1c958d1ca",
+    "crates": [
+      "parking_lot_core-0.9.10"
+    ],
+    "snapshotId": "1728938e6af33291d1b29dfbcc40277e7457cec9"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-parking-lot/librust-parking-lot-dev_0.12.3-1_amd64.deb",
+    "sha256": "02a60c8f0ad53b937ceeb1c86100922f7c48e852e685abcc33f392c705f19e77",
+    "crates": [
+      "parking_lot-0.12.3"
+    ],
+    "snapshotId": "be06680a92b5d06478f41d4f75e808d195126dd0"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-percent-encoding/librust-percent-encoding-dev_2.3.1-1_amd64.deb",
+    "sha256": "e81cf7a0ad8feb74a4eebca803143e594a84f7b36100f1bf244e8ebfdc8227c0",
+    "crates": [
+      "percent-encoding-2.3.1"
+    ],
+    "snapshotId": "dd896438f4166ccbb14430b4cbad8e8533d95556"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-phf-codegen/librust-phf-codegen-dev_0.11.2-1%2bb2_amd64.deb",
+    "sha256": "5ece4541d6d17d3e634330d2e289b1e1b8ff8cd21271ea202fcf4039386927f3",
+    "crates": [
+      "phf_codegen-0.11.2"
+    ],
+    "snapshotId": "70a5a5d6e69ce681006a8c7efd3ab1d38ba0dd22"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-phf/librust-phf-dev_0.11.2-1%2bb2_amd64.deb",
+    "sha256": "811e284dd9a5c80f1490349411f76c458e214699bd747f092226456e2478de46",
+    "crates": [
+      "phf-0.11.2"
+    ],
+    "snapshotId": "26e7cd120982fb49beedef475c96081d1873f2e3"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-phf-generator/librust-phf-generator-dev_0.11.2-2_amd64.deb",
+    "sha256": "9b075740a775d61f099307a6aae7abb9b560d2315a24aaaa99f82ca289cfc6ed",
+    "crates": [
+      "phf_generator-0.11.2"
+    ],
+    "snapshotId": "d65f0c1dc7b2876c690bc4bc530ae4d6f6e83978"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-phf-macros/librust-phf-macros-dev_0.11.2-1%2bb2_amd64.deb",
+    "sha256": "bf8273e3198dd736dd642c265b6a08bb6640cfd9b11eb1b2a6d4ca9bd23203a6",
+    "crates": [
+      "phf_macros-0.11.2"
+    ],
+    "snapshotId": "766c8004126aacec420252f7cc70ff48ed2b3a20"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-phf-shared/librust-phf-shared-dev_0.11.2-2_amd64.deb",
+    "sha256": "4c21017202c1e0eae4c1ca18757733965cf6428e9dbaf56f0d8c067faabda4a7",
+    "crates": [
+      "phf_shared-0.11.2"
+    ],
+    "snapshotId": "004e093a9497da656ca9dcfb33c7262794de8e4f"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-pin-project-lite/librust-pin-project-lite-dev_0.2.13-1%2bb2_amd64.deb",
+    "sha256": "be05c93cd7051d734371aca320c2e12a3989be481970704b305fc7ec5e4e1d1a",
+    "crates": [
+      "pin-project-lite-0.2.13"
+    ],
+    "snapshotId": "892a58d96addda328558248f35d6091c56e8a1a9"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-pin-utils/librust-pin-utils-dev_0.1.0-1%2bb2_amd64.deb",
+    "sha256": "72672200c4f28f7226b46af6c8eb94c724d98cf726aa84b876c90a810237fea2",
+    "crates": [
+      "pin-utils-0.1.0"
+    ],
+    "snapshotId": "d9507f3d3082b99a201a9e4a8f830bf8c135eded"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-precomputed-hash/librust-precomputed-hash-dev_0.1.1-1%2bb2_amd64.deb",
+    "sha256": "be540e6d842b106147da3985a9c8065b685b5e512b72de08d7f38e8e4c91b9fa",
+    "crates": [
+      "precomputed-hash-0.1.1"
+    ],
+    "snapshotId": "24b3e1ece7584451631b2eca20c9cc959d5a898d"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-proc-macro2/librust-proc-macro2-dev_1.0.92-1%2bb1_amd64.deb",
+    "sha256": "c7c7dd7cdc8f16934fbcfd4d9f4de7d65aa457cdcc0e7fe59ecc8a56c665b502",
+    "crates": [
+      "proc-macro2-1.0.92"
+    ],
+    "snapshotId": "314e24072b477d4dc070130a206023cad9b78df1"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-quote/librust-quote-dev_1.0.40-1_amd64.deb",
+    "sha256": "ce439fa5fb54fdd2d1f614737b1de55d159de5b8b8878c17aa86d90e881d4f1f",
+    "crates": [
+      "quote-1.0.40"
+    ],
+    "snapshotId": "194a4ace1ab247317d8aa5fc7882f18724a08318"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-rand-core/librust-rand-core-dev_0.6.4-2_amd64.deb",
+    "sha256": "4b6998cc6104e53d2ba0f35e235330c37a5403d9676dbdfeca67278dbff0f1a0",
+    "crates": [
+      "rand_core-0.6.4"
+    ],
+    "snapshotId": "a71c24ac63f6e8e8ef4013ad7231d27e34169912"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-rand/librust-rand-dev_0.8.5-1%2bb2_amd64.deb",
+    "sha256": "270a72598cf9eb66c9c3f4a4c17d9259d8abd131a6c12991b05dfefc84009c40",
+    "crates": [
+      "rand-0.8.5"
+    ],
+    "snapshotId": "4082d6736f16afde7992ed3814284612ef96da0c"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-reqwest/librust-reqwest-dev_0.12.15-1_amd64.deb",
+    "sha256": "dd49c7391b33a29b52d2c17b9603858f74af64365f2db27db2bc547aaeebea6d",
+    "crates": [
+      "reqwest-0.12.15"
+    ],
+    "snapshotId": "ce36821e9aef552ce2b3df4266f32eb45a74d7ee"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-ring/librust-ring-dev_0.17.14-2_amd64.deb",
+    "sha256": "68dec6f9e6e031b4ae17df7be67b107cdfbadf54d36c631ea079d83b9de1cd28",
+    "crates": [
+      "ring-0.17.14"
+    ],
+    "snapshotId": "7f93b8c74d5897b3e78817b89cae783a4a31a498"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-rustc-demangle/librust-rustc-demangle-dev_0.1.24-1_amd64.deb",
+    "sha256": "1832fa99bfc810c4eeb4546b528a5416016d225796235329bc0f6fd44a69544f",
+    "crates": [
+      "rustc-demangle-0.1.24"
+    ],
+    "snapshotId": "1d1e6192456c56c85705b5f78173dafdfcefcae5"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-rustls/librust-rustls-dev_0.23.26%2bds-1_all.deb",
+    "sha256": "05499d503f8fc436a6bf944f60df14e8578d212a0d8726b536155f60fd98aca6",
+    "crates": [
+      "rustls-0.23.26"
+    ],
+    "snapshotId": "51137d4a9fc09eabf960a3a0177f32a127586832"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-rustls-native-certs/librust-rustls-native-certs-dev_0.6.3-7_all.deb",
+    "sha256": "5886dc1dc533903eafd7d468fa41f6b4d28eb1014e80dfd301520e4f328bcc8b",
+    "crates": [
+      "rustls-native-certs-0.6.3"
+    ],
+    "snapshotId": "73ade9553782e1467a0c7b9c089d112bb56741cb"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-rustls-pemfile/librust-rustls-pemfile-dev_2.2.0-3_amd64.deb",
+    "sha256": "4b5cdd76bdd3fab56f10c92ee9061da424254a68e8263a87289e1f7e81094258",
+    "crates": [
+      "rustls-pemfile-2.2.0"
+    ],
+    "snapshotId": "c26200fdfa5eb35021bb96706b7a56f28d5afdf1"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-rustls-pki-types/librust-rustls-pki-types-dev_1.11.0-2_all.deb",
+    "sha256": "ed8dc6345e1f63f023e9d1c1f5d3f87506dc94e2b8a948f484a0c46bc7f301bb",
+    "crates": [
+      "rustls-pki-types-1.11.0"
+    ],
+    "snapshotId": "6dd649652320967d1ecd53dd8d3b62e51ca3d2a5"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-rustls-webpki/librust-rustls-webpki-dev_0.102.8-5_all.deb",
+    "sha256": "914ebcea8c1cd1d5b7d36b390968cec7713cad7d6fcd70e7edd819182a6a5458",
+    "crates": [
+      "rustls-webpki-0.102.8"
+    ],
+    "snapshotId": "9723c99707dc50719f6f50a26f74bacdc64bdb25"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-rustversion/librust-rustversion-dev_1.0.14-1%2bb2_amd64.deb",
+    "sha256": "f261337bf8f86c0f591b5b2c653f8a9ae7fb629ee4d0f31162db71a9d1332e6f",
+    "crates": [
+      "rustversion-1.0.14"
+    ],
+    "snapshotId": "9992c8c03cec76ba54e3736c9c553a2229457e3d"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-ryu/librust-ryu-dev_1.0.19-1_amd64.deb",
+    "sha256": "1343d2ded49c0d214ca3899b3f17963e07407ceb8579f79481600e317b8f4f16",
+    "crates": [
+      "ryu-1.0.19"
+    ],
+    "snapshotId": "3ccec693a0143d485fd46c58f09e1bca434cf420"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-scopeguard/librust-scopeguard-dev_1.2.0-1_amd64.deb",
+    "sha256": "6363a74a98a98b3a254092c5367d6047b214ae238bc231f8a0d706bce3235d98",
+    "crates": [
+      "scopeguard-1.2.0"
+    ],
+    "snapshotId": "e4bbcf840d33ef96e98cefba5d001c827d922a70"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-scraper/librust-scraper-dev_0.20.0-1_amd64.deb",
+    "sha256": "56f3dc57718595f70a9559522a6336b57f16500581fcbcf045c8e03e357a6533",
+    "crates": [
+      "scraper-0.20.0"
+    ],
+    "snapshotId": "3784115331b3fd26a77b6bba8121627f95565bff"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-selectors/librust-selectors-dev_0.25.0-2%2bb2_amd64.deb",
+    "sha256": "11e89e807d48c988ae31099c45a770b435f60dce51121a1b7d8afffd1d85a82a",
+    "crates": [
+      "selectors-0.25.0"
+    ],
+    "snapshotId": "be6a74809298559b336ba3cbd4e665037628fcd0"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-serde-derive/librust-serde-derive-dev_1.0.217-1_amd64.deb",
+    "sha256": "b28c7026d65f8349e1995b5eb1b1f1073a4067b7e6a3c1b1d428944126af7293",
+    "crates": [
+      "serde_derive-1.0.217"
+    ],
+    "snapshotId": "256d48b95e35ea0193306fbcefacdbc7a4b52621"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-serde/librust-serde-dev_1.0.217-1_amd64.deb",
+    "sha256": "e33cf5268a0c0709f12a9a25787fa44a927b1b8558f02c903048c7233cae39dd",
+    "crates": [
+      "serde-1.0.217"
+    ],
+    "snapshotId": "90ee31ca4ce9de2c5692e2c99c7074afa8440dbd"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-serde-json/librust-serde-json-dev_1.0.139-1_amd64.deb",
+    "sha256": "57a10142537b4f1ec783c3a79f52182b37f77e3d77b65437da4ddce096e1e104",
+    "crates": [
+      "serde_json-1.0.139"
+    ],
+    "snapshotId": "0d32d2c32d6bcf1e638eb7baf4477613a5e520f6"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-serde-path-to-error/librust-serde-path-to-error-dev_0.1.9-1%2bb2_amd64.deb",
+    "sha256": "310f556f671423081bfb59adc05d69485c4bc81d7ddec436c3fc3291dc1200bf",
+    "crates": [
+      "serde_path_to_error-0.1.9"
+    ],
+    "snapshotId": "d3d815de90f094e6831a61a2583e9ac609fac7d3"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-serde-urlencoded/librust-serde-urlencoded-dev_0.7.1-1%2bb2_amd64.deb",
+    "sha256": "227576ad4e61e0eff18a8ab4392b9532bd7918f192c117bdff04391ed23a30f6",
+    "crates": [
+      "serde_urlencoded-0.7.1"
+    ],
+    "snapshotId": "8aa286176821dd6dd62d5dd6d66271b8d174f8bd"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-servo-arc/librust-servo-arc-dev_0.3.0-1%2bb1_amd64.deb",
+    "sha256": "d0b85a3ef0892fcf0a000070dcdd8feee0a18c6b2c8f899734b1c360045f8646",
+    "crates": [
+      "servo_arc-0.3.0"
+    ],
+    "snapshotId": "15812149a617569c633e28032ac458056782f94f"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-sha2/librust-sha2-dev_0.10.8-1%2bb2_amd64.deb",
+    "sha256": "f397199cef865eef9f53327507ffdca665fd540caf8d3fd2064ee905ef490953",
+    "crates": [
+      "sha2-0.10.8"
+    ],
+    "snapshotId": "73d8507d20fe9dd75c7b64b1ac23a639590d0524"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-shlex/librust-shlex-dev_1.3.0-1_amd64.deb",
+    "sha256": "757dcf41be3b0b798a73241c96eae34a709b6b110228d3542ce70db88ed1638c",
+    "crates": [
+      "shlex-1.3.0"
+    ],
+    "snapshotId": "e33d06a86850fae8d020d068b821543679d37e74"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-siphasher/librust-siphasher-dev_1.0.1-1_amd64.deb",
+    "sha256": "c8afc522beac1e88465b312649a02ce15a568bb4768c42160c94621d6033ae64",
+    "crates": [
+      "siphasher-1.0.1"
+    ],
+    "snapshotId": "c668ea83d92561833fe9cb357603a65528424a29"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-smallvec/librust-smallvec-dev_1.13.2-1_amd64.deb",
+    "sha256": "75764c3f222a54c1e93aa1840dae5738b7409b1b2a14683c24c1519126b5d771",
+    "crates": [
+      "smallvec-1.13.2"
+    ],
+    "snapshotId": "cadeca0f4859f8ecc1f8fdd5a9a2c2536532cafc"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-socket2/librust-socket2-dev_0.5.8-1_amd64.deb",
+    "sha256": "d4731cbd583bb28f3f619977c0134f32a36d3465c925fa244df490c739827d39",
+    "crates": [
+      "socket2-0.5.8"
+    ],
+    "snapshotId": "05541d3c5703dda9d2f5e0c9bb403c44e79eed9e"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-stable-deref-trait/librust-stable-deref-trait-dev_1.2.0-1%2bb2_amd64.deb",
+    "sha256": "f56c9b1f4c59bc6b53efe7139e369b4bd9af4cf377c0ada1a4bc7d4b0af43a6c",
+    "crates": [
+      "stable_deref_trait-1.2.0"
+    ],
+    "snapshotId": "a4da8a2ca559742a9cc2f64975bb69db245af540"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-string-cache-codegen/librust-string-cache-codegen-dev_0.5.2-2%2bb1_amd64.deb",
+    "sha256": "707ac471a380d42979492466feb566e969e86c4d21418a594bf5daa1ca884045",
+    "crates": [
+      "string_cache_codegen-0.5.2"
+    ],
+    "snapshotId": "aa711f75dc8ac157211c1e3de2024943f6b8c0e4"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-string-cache/librust-string-cache-dev_0.8.7-1%2bb2_amd64.deb",
+    "sha256": "0831c8e5716f72e5c0e05c12036fd56ce3dfc05254d29f9c2b5e60867ce0319e",
+    "crates": [
+      "string_cache-0.8.7"
+    ],
+    "snapshotId": "0d0975846ef6b87bb6c9a039a52da622a19af673"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-subtle/librust-subtle-dev_2.6.1-1_amd64.deb",
+    "sha256": "326e5bbd21e2c00f2beef83ec1e5b8db65544d457aa05ac695c7cf8d5c00d286",
+    "crates": [
+      "subtle-2.6.1"
+    ],
+    "snapshotId": "073de95a82191d5a0ceeb7a8d72d013fab9762b1"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-syn/librust-syn-dev_2.0.98-1_amd64.deb",
+    "sha256": "ef704aecf33a713f92dfef724fc10d747649ae6e7a90c31afe54aa2a1a3db71e",
+    "crates": [
+      "syn-2.0.98"
+    ],
+    "snapshotId": "0f7a69c1e7ce9b7836f5c746e29aaa40c7d61ff6"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-sync-wrapper/librust-sync-wrapper-dev_1.0.2-1_amd64.deb",
+    "sha256": "596b385121bb397d2f3da603c7710a20c16695717f17fa631e7320cecab0dd1b",
+    "crates": [
+      "sync_wrapper-1.0.2"
+    ],
+    "snapshotId": "958886aa5f1198320e11bccf87a923160aaf3281"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tendril/librust-tendril-dev_0.4.3-1%2bb2_amd64.deb",
+    "sha256": "0528d9e95fc02240133b3f9b087ddaf7e1d2c77364e1c90b89832eff267ad1d6",
+    "crates": [
+      "tendril-0.4.3"
+    ],
+    "snapshotId": "6b811063dfec84aaac6ff9edc92de05dadbb3dc7"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tinyvec/librust-tinyvec-dev_1.6.0-2%2bb2_amd64.deb",
+    "sha256": "52fd76e6675b2d3c7792d96a750c491359310dbdb78a6e9f2de910dcf55c8f8f",
+    "crates": [
+      "tinyvec-1.6.0"
+    ],
+    "snapshotId": "dce4f21a45380e3ab1699d47b47322ef1be2bdb8"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tinyvec-macros/librust-tinyvec-macros-dev_0.1.0-1%2bb2_amd64.deb",
+    "sha256": "94833676279ae7be9b0e516af17af24f6dd95f66fc201d3d8d585fb67701c62f",
+    "crates": [
+      "tinyvec_macros-0.1.0"
+    ],
+    "snapshotId": "f2923f016d386e9bda9671ed3269eb098b24a02d"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tokio/librust-tokio-dev_1.43.1-1_amd64.deb",
+    "sha256": "e524b6230af1fad10489c2021eec35c1fa78d1c5cc041c4ba300638a31eef90a",
+    "crates": [
+      "tokio-1.43.1"
+    ],
+    "snapshotId": "91963db60d9e0a3a54f772c9d084e183ca65ce78"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tokio-macros/librust-tokio-macros-dev_2.5.0-1_amd64.deb",
+    "sha256": "f34ff878b3b75ca15abc570f8868c8d65872e625d9e4cf5df2be369e42ea6b30",
+    "crates": [
+      "tokio-macros-2.5.0"
+    ],
+    "snapshotId": "3e4110d5191944c3c00f807d6129890ddc03de9b"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tokio-rustls/librust-tokio-rustls-dev_0.26.1-2_amd64.deb",
+    "sha256": "17cabab6d5f9923907102a806b67bb556605659a4ec9e02bf0c553ef555f69e8",
+    "crates": [
+      "tokio-rustls-0.26.1"
+    ],
+    "snapshotId": "85568961084f30d33e35f83ccf55882e260c86f1"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tokio-util/librust-tokio-util-dev_0.7.10-1_amd64.deb",
+    "sha256": "0d43d7cd36991d034af2dab6a5eb383ddb7e8e5765d89847e475e463dd6b60a5",
+    "crates": [
+      "tokio-util-0.7.10"
+    ],
+    "snapshotId": "1cb6363754201dbfcfbe48575b1484c7a08340ca"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tower/librust-tower-dev_0.5.2-2_amd64.deb",
+    "sha256": "3cb50305ac62c38ac464001328360474e8f009ab314806fd6eedc52aced387dd",
+    "crates": [
+      "tower-0.5.2"
+    ],
+    "snapshotId": "c3c5f006f9a47001141726efbecdc12a3efedff9"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tower-layer/librust-tower-layer-dev_0.3.3-1_amd64.deb",
+    "sha256": "f4346980a6f2aaebf3de8997ac7e96d11c1ec10741df6167877acbb5b0298570",
+    "crates": [
+      "tower-layer-0.3.3"
+    ],
+    "snapshotId": "165a54e991a9121ed40b1e17c84e96d300981309"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tower-service/librust-tower-service-dev_0.3.3-1_amd64.deb",
+    "sha256": "54590009911053ab88e5bccb930fdbe2d7beb08ea8d7eb3e0496ae7d931a81f5",
+    "crates": [
+      "tower-service-0.3.3"
+    ],
+    "snapshotId": "062f10feafa781ebbed3b24c49aceff26d8af11b"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tracing-core/librust-tracing-core-dev_0.1.32-1_amd64.deb",
+    "sha256": "eaf12bdfd79b9be619d5fc1f5d664d61f9748c0ec08e603b8021dc9bbf5e97ae",
+    "crates": [
+      "tracing-core-0.1.32"
+    ],
+    "snapshotId": "e609befcf6d6a4685c45d70e65bfdc4aec7477c4"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-tracing/librust-tracing-dev_0.1.40-1_amd64.deb",
+    "sha256": "f9faa34f5542f918038175925368f4f54fc7a9ff8f22cd970b6371be2e4244a1",
+    "crates": [
+      "tracing-0.1.40"
+    ],
+    "snapshotId": "0c98312c567c884d312bc53832eb472e61109d60"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-try-lock/librust-try-lock-dev_0.2.5-1_amd64.deb",
+    "sha256": "1513e2c6efd5d1ec58ec1ce100263ec13e796037fb7bdda0d21f1de21b0bcc69",
+    "crates": [
+      "try-lock-0.2.5"
+    ],
+    "snapshotId": "eefddd32f32283a27dedae90e1222ddb130f30e1"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-typenum/librust-typenum-dev_1.17.0-3_amd64.deb",
+    "sha256": "4353bd9da5389f693f7c9b20ee81b378858c60e8440280d47ad6fda2b478e472",
+    "crates": [
+      "typenum-1.17.0"
+    ],
+    "snapshotId": "d52a8619034dd5e8f16127b87f503f5d4e484fa5"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-unicode-bidi/librust-unicode-bidi-dev_0.3.17-1_amd64.deb",
+    "sha256": "1c90134cfdc915c194e14de7f58d6cfd0b4cc8049d36cd4cabf2b3bd7fd96e4a",
+    "crates": [
+      "unicode-bidi-0.3.17"
+    ],
+    "snapshotId": "adea532938be498db0ea20c7d6f574cd696cf55a"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-unicode-ident/librust-unicode-ident-dev_1.0.13-1_amd64.deb",
+    "sha256": "afb26e7dfc91de355a433683493f361a2a415a3ca5831efa2fea35d42c0c1e43",
+    "crates": [
+      "unicode-ident-1.0.13"
+    ],
+    "snapshotId": "1eab30fb294c221c762944a5ade1862ee60e73d1"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-unicode-joining-type/librust-unicode-joining-type-dev_1.0.0-1%2bb1_amd64.deb",
+    "sha256": "ace746dbe24ac72583f487d86f41965fc46abe6d88b6e149fbebd85dce85aba9",
+    "crates": [
+      "unicode-joining-type-1.0.0"
+    ],
+    "snapshotId": "02cadcca92ffae36ec07357e53d0323a8e9f3d69"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-unicode-normalization/librust-unicode-normalization-dev_0.1.24-1_amd64.deb",
+    "sha256": "183b1525da1d87759af26645f1e526208a3f09c6b8102b63fbdb34d66bd3fca0",
+    "crates": [
+      "unicode-normalization-0.1.24"
+    ],
+    "snapshotId": "6eb4f4e1361a205ccce235e3006287ef87be744b"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-unicode-width-0.1/librust-unicode-width-0.1-dev_0.1.14-2%2bb2_amd64.deb",
+    "sha256": "46668881a2ee79022d158d997ae5e1e56bd52d728fc1f87356ec69249504aa29",
+    "crates": [
+      "unicode-width-0.1.14"
+    ],
+    "snapshotId": "661c89194b1585457a4c3c28fb9fe80c8c289e86"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-untrusted/librust-untrusted-dev_0.9.0-2%2bb2_amd64.deb",
+    "sha256": "216422b8a8f49f07303b7ba2d9a52fe9f67b0dcd6e7f91967ae304b15c3325da",
+    "crates": [
+      "untrusted-0.9.0"
+    ],
+    "snapshotId": "8b065b2cb13b1694267ee521fb02f1983bc64ece"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-url/librust-url-dev_2.5.4-3_amd64.deb",
+    "sha256": "212dd246f356c171478004bf03fed286c1ce60805fcd717251b0f522870c2901",
+    "crates": [
+      "url-2.5.4"
+    ],
+    "snapshotId": "db8ee107599c6b1a060a21ec6c6bd1ab306e2854"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-utf-8/librust-utf-8-dev_0.7.6-2%2bb3_amd64.deb",
+    "sha256": "4d17ea184d6dc22318b411465f76ae9928f3cbd295bb3fcceceb955d78ea4e49",
+    "crates": [
+      "utf-8-0.7.6"
+    ],
+    "snapshotId": "28620d963b2a58fd95409e95e9e259b211f3107b"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-utf8-iter/librust-utf8-iter-dev_1.0.4-1%2bb1_amd64.deb",
+    "sha256": "04a3732a6800061eb31ae4e89e8e58019d9752674b3ca3c351f4beb921739e4a",
+    "crates": [
+      "utf8_iter-1.0.4"
+    ],
+    "snapshotId": "1e7d12af51a9c5f8db0b04631ae19eadd7b60672"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-version-check/librust-version-check-dev_0.9.5-1_amd64.deb",
+    "sha256": "65d5ad9df1f2a4abb9b65de460c397383904626b7e869ebec6cc4f43cbfc0878",
+    "crates": [
+      "version_check-0.9.5"
+    ],
+    "snapshotId": "9c8bcba2e023ac0c7041ef218e66e49097d4312e"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-want/librust-want-dev_0.3.0-1%2bb2_amd64.deb",
+    "sha256": "8dbfcdc4aff3ffd52946406875e110a8477b4330a203042b8fd6a9cf3033efa2",
+    "crates": [
+      "want-0.3.0"
+    ],
+    "snapshotId": "d012b388ff1b94d6eefaa24725f8e757e50b88fd"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-zerocopy-derive/librust-zerocopy-derive-dev_0.7.34-1_amd64.deb",
+    "sha256": "69cd9bb4f1a8a7358be73ebeec43a0f013b6227d8408f6f2979eb9d5e782ddab",
+    "crates": [
+      "zerocopy-derive-0.7.34"
+    ],
+    "snapshotId": "144197a3b804b5eae314688dec9a5bfb1ea323a5"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-zerocopy/librust-zerocopy-dev_0.7.34-1_amd64.deb",
+    "sha256": "e23ebe89a804d33fd54eb05f70cc34261439a824544d8544321f7f70e1974020",
+    "crates": [
+      "zerocopy-0.7.34"
+    ],
+    "snapshotId": "bc9740c99b66d8bd46ec81da794be18e81e62973"
+  },
+  {
+    "url": "https://deb.debian.org/debian/pool/main/r/rust-zeroize/librust-zeroize-dev_1.8.1-1_amd64.deb",
+    "sha256": "a6f6ea6d5a9e69fef295b52e49d1e18c806f035f03dc5e63c6a11dc809167a76",
+    "crates": [
+      "zeroize-1.8.1"
+    ],
+    "snapshotId": "541a962fe4bab1de0b54ddea53cc8efc4b342f76"
+  }
+]
