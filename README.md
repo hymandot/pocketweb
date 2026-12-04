@@ -4,9 +4,12 @@ PocketWeb is a local reading library for web pages you want to keep. Save a reci
 
 ![An empty PocketWeb library with a field for saving the first page](docs/library.png)
 
-## Install on Linux
+## Install PocketWeb
 
-Download the `.deb` package from the latest release, open it in your graphical software installer, and launch **PocketWeb** from the applications menu. An existing default browser opens the library. The current package targets Debian-compatible x86-64 Linux with glibc 2.39 or newer. [GitHub releases](https://github.com/hymandot/pocketweb/releases/latest)
+- **Windows 10 or 11 (x64).** Download the Windows `.exe` installer, run it, and choose **PocketWeb** from the Start menu. Installation is for your Windows user and requires no administrator rights. The installer is unsigned, so Windows may show a SmartScreen prompt.
+- **Debian-compatible Linux (x86-64).** Open the `.deb` package in your graphical software installer, then launch **PocketWeb** from the applications menu. Requires glibc 2.39 or newer.
+
+The library opens in your default browser. [Download PocketWeb from GitHub](https://github.com/hymandot/pocketweb/releases/latest)
 
 The library starts empty and belongs to the browser profile used to open PocketWeb. After the first launch, the cached interface and saved pages work without Internet access. Export a library backup before clearing browser data, changing profiles, or moving to a new device. PocketWeb requires no account, subscription, API key, or hosted service.
 
@@ -44,6 +47,15 @@ make package
 ```
 
 Browser tests expect a running production build and Chromium or Chrome. Set `POCKETWEB_URL` to change the app address and `CHROME_PATH` to choose the executable. `make package` creates a Debian installer in `release/`. The GitHub Actions workflow builds, checks, tests, and uploads the installer.
+
+The Windows installer build uses PowerShell 7, the Node and Rust versions pinned in this repository, the MSVC C++ build tools, and Inno Setup 6.3 or newer. Run these commands from the repository root.
+
+```powershell
+npm ci
+./tools/windows/package.ps1 -TestEngine
+```
+
+The script builds for x64 with the crates.io lockfile in `tools/windows` and writes the installer to `release/`. Pass `-InnoCompiler` if `ISCC.exe` is installed outside the default Inno Setup 6 directory. Windows CI tests the installed copy with Edge and uploads the installer artifact.
 
 ## Design and scope
 

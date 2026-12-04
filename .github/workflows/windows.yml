@@ -1,0 +1,33 @@
+name: PocketWeb Windows
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  installer:
+    runs-on: windows-2025
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: rustup show
+      - run: npm ci
+      - name: Build installer and test Rust engine
+        run: ./tools/windows/package.ps1 -TestEngine
+      - name: Test installed PocketWeb
+        run: ./tools/windows/test-package.ps1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pocketweb-windows-x64
+          path: release/*_windows_x64_setup.exe
+          if-no-files-found: error
