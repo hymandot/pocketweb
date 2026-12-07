@@ -31,7 +31,7 @@ Version 0.1.1 removes built-in samples from existing libraries. Collections cont
 
 ## Build from source
 
-The verified path uses Linux, Node from [`.nvmrc`](.nvmrc), Rust from [`rust-toolchain.toml`](rust-toolchain.toml), and Python 3.11+, Make, a C compiler, `dpkg-deb`, and `objdump`. The pinned Rust dependencies come from a hash-verified Debian source set. The release build embeds the compiled interface into the engine.
+The Linux build uses Node from [`.nvmrc`](.nvmrc), Rust from [`rust-toolchain.toml`](rust-toolchain.toml), Python 3.11+, Make, a C compiler, `dpkg-deb`, and `objdump`. Both installers use the crate versions and checksums in the workspace lockfile. After fetching dependencies, the Rust build and tests run offline. The release build embeds the compiled interface into the engine.
 
 ```sh
 make dependencies
@@ -57,7 +57,7 @@ npm ci
 ./tools/windows/package.ps1 -TestEngine
 ```
 
-The script builds for x64 with the crates.io lockfile in `tools/windows` and writes the installer to `release/`. Pass `-InnoCompiler` if `ISCC.exe` is installed outside the default Inno Setup 6 directory. Windows CI tests the installed copy with Edge and uploads the installer artifact.
+The script builds for x64 with the workspace lockfile and writes the installer to `release/`. Pass `-InnoCompiler` if `ISCC.exe` is installed outside the default Inno Setup 6 directory. Windows CI tests the installed copy with Edge and uploads the installer artifact.
 
 ## Design and scope
 

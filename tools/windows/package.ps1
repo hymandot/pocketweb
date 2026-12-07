@@ -13,9 +13,8 @@ $previousRustFlags = $env:RUSTFLAGS
 try {
     Push-Location $root
     npm run build
-    Copy-Item Cargo.toml, rust-toolchain.toml $workspace
+    Copy-Item Cargo.toml, Cargo.lock, rust-toolchain.toml $workspace
     Copy-Item -Recurse engine, dist $workspace
-    Copy-Item (Join-Path $PSScriptRoot 'Cargo.lock') $workspace
     Set-Location $workspace
 
     $target = 'x86_64-pc-windows-msvc'
@@ -36,7 +35,7 @@ try {
     }
     $metadata = cargo metadata --locked --format-version 1 --filter-platform $target | ConvertFrom-Json
     $crateLicenses = New-Item -ItemType Directory (Join-Path $licenses 'rust')
-    $supplementalNotices = @('fxhash-0.2.1', 'include_dir-0.7.3', 'include_dir_macros-0.7.4', 'mac-0.1.1', 'phf-0.10.1', 'phf_codegen-0.10.0', 'phf_generator-0.10.0', 'phf_shared-0.10.0', 'selectors-0.25.0', 'servo_arc-0.3.0')
+    $supplementalNotices = Get-Content (Join-Path $root 'tools/supplemental-crate-notices.txt')
     Copy-Item (Join-Path $PSScriptRoot 'notices\*') $licenses
     foreach ($crate in $metadata.packages) {
         if (-not $crate.source) { continue }

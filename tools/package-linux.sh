@@ -9,12 +9,7 @@ install -Dm644 frontend/public/mark.svg "$staging/usr/share/icons/hicolor/scalab
 install -Dm644 LICENSE "$staging/usr/share/doc/pocketweb/copyright"
 install -Dm644 node_modules/@fontsource-variable/manrope/LICENSE "$staging/usr/share/doc/pocketweb/licenses/Manrope-OFL.txt"
 install -Dm644 node_modules/@fontsource-variable/newsreader/LICENSE "$staging/usr/share/doc/pocketweb/licenses/Newsreader-OFL.txt"
-for copyright in .deps/vendor/usr/share/doc/librust-*/copyright; do
-    if [[ -f "$copyright" ]]; then
-        crate="$(basename "$(dirname "$copyright")")"
-        install -m644 "$copyright" "$staging/usr/share/doc/pocketweb/licenses/$crate.txt"
-    fi
-done
+python3 tools/copy-rust-notices.py "$staging/usr/share/doc/pocketweb/licenses"
 mkdir -p "$staging/DEBIAN" "$staging/usr/share/applications" release
 cat > "$staging/usr/share/applications/pocketweb.desktop" <<'DESKTOP'
 [Desktop Entry]
