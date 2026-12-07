@@ -93,7 +93,7 @@ function navButton(id: View, label: string, glyph: Icon, count?: number, color?:
 function sidebar(): string {
   const used = Math.min(100, bytes / (library.settings.storageMb * 1048576) * 100)
   const total = library.articles.filter((article) => !article.archived).length
-  return `<aside class="sidebar ${navOpen ? 'nav-open' : ''}" aria-label="${text('Menu')}">
+  return `<aside id="library-menu" class="sidebar ${navOpen ? 'nav-open' : ''}" aria-label="${text('Menu')}">
     <button class="brand" type="button" data-action="view" data-value="library" aria-label="PocketWeb">
       <img src="/mark.svg" width="33" height="33" alt=""><span>PocketWeb</span>
     </button>
@@ -121,7 +121,7 @@ function sidebar(): string {
 function topbar(): string {
   const shortcut = /Mac|iPhone|iPad/.test(navigator.platform) ? '⌘ K' : 'Ctrl K'
   return `<header class="topbar">
-    <button class="icon-button mobile-menu" data-action="nav" aria-expanded="${navOpen}" aria-label="${text('Menu')}">${icon('menu')}</button>
+    <button class="icon-button mobile-menu" data-action="nav" aria-controls="library-menu" aria-expanded="${navOpen}" aria-label="${text('Menu')}">${icon('menu')}</button>
     ${library.articles.length ? `<div class="searchbox">${icon('search',19)}
       <input id="search" type="search" maxlength="180" autocomplete="off" aria-label="${text('Search your library…')}" placeholder="${text('Search your library…')}" value="${e(query)}">
       <button class="icon-button compact clear-search" data-action="clear-search" ${query ? '' : 'hidden'} aria-label="${text('Clear search')}">${icon('close', 15)}</button>
@@ -287,6 +287,13 @@ function render(focusSearch = false): void {
       <section id="results" aria-label="${text('Saved pages')}">${list()}</section>`}</main></div>`
   if (focusSearch) document.querySelector<HTMLInputElement>('#search')?.focus()
   else window.scrollTo(0, offset)
+}
+
+function toggleNavigation(): void {
+  navOpen = !navOpen
+  render()
+  const destination = navOpen ? '#library-menu .nav-link[aria-current="page"]' : '.mobile-menu'
+  document.querySelector<HTMLElement>(destination)?.focus({ preventScroll: true })
 }
 
 function showDialog(title: string, description: string, contents: string, action = '', primary = ''): void {
@@ -565,7 +572,7 @@ async function actions(event: MouseEvent): Promise<void> {
   const value = button.dataset.value ?? ''
   const article = byId(value)
   if (action === 'close') dialog.close()
-  if (action === 'nav') { navOpen = !navOpen; render() }
+  if (action === 'nav') toggleNavigation()
   if (action === 'save') saveDialog()
   if (action === 'new-collection') collectionDialog()
   if (action === 'settings') settingsDialog()
@@ -582,6 +589,7 @@ async function actions(event: MouseEvent): Promise<void> {
     navOpen = false
     render()
     window.scrollTo(0, 0)
+    document.querySelector<HTMLElement>('#main')?.focus({ preventScroll: true })
   }
   if (action === 'filter') {
     status = value as Status
@@ -666,9 +674,8 @@ dialog.addEventListener('click', handleClick)
 
 document.addEventListener('keydown', (event) => {
   if (navOpen && !dialog.open && event.key === 'Escape') {
-    navOpen = false
-    render()
-    document.querySelector<HTMLElement>('.mobile-menu')?.focus()
+    event.preventDefault()
+    toggleNavigation()
   }
   if (dialog.open || !((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k')) return
   event.preventDefault()

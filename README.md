@@ -2,6 +2,8 @@
 
 PocketWeb is a local reading library for web pages you want to keep. Save a recipe before a trip, file a how-to guide for later, or send a collection that opens in an ordinary browser without an account. PocketWeb uses a Rust capture engine and a TypeScript interface.
 
+Maintained by [HymanCodes](https://github.com/hymandot).
+
 ![An empty PocketWeb library with a field for saving the first page](docs/library.png)
 
 ## Install PocketWeb
