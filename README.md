@@ -1,29 +1,25 @@
 # PocketWeb
 
-PocketWeb saves readable copies of web pages in a local library. Organize snapshots into collections, read them offline, and export collections as portable library files or standalone HTML.
+PocketWeb saves readable copies of public web pages in a library on your device. Search saved text offline, group pages into collections, and share a collection as a self-contained HTML file that opens in a browser.
+
+[Download PocketWeb](https://github.com/hymandot/pocketweb/releases/latest) · [Mobile view](docs/mobile.png)
 
 ![An empty PocketWeb library with a field for saving the first page](docs/library.png)
 
-## Install PocketWeb
+## Install
 
 - **Windows 10 or 11 (x64).** Download the Windows `.exe` installer, run it, and choose **PocketWeb** from the Start menu. Installation is for your Windows user and requires no administrator rights. The installer is unsigned, so Windows may show a SmartScreen prompt.
 - **Debian-compatible Linux (x86-64).** Open the `.deb` package in your graphical software installer, then launch **PocketWeb** from the applications menu. Requires glibc 2.39 or newer.
 
-The library opens in your default browser. [Download PocketWeb from GitHub](https://github.com/hymandot/pocketweb/releases/latest)
+PocketWeb opens in your default browser. After the first launch, the app and saved pages work offline in that browser profile. Export a backup before clearing browser data, changing profiles, or moving to a new device.
 
-The library starts empty and belongs to the browser profile used to open PocketWeb. After the first launch, the cached interface and saved pages work without Internet access. Export a library backup before clearing browser data, changing profiles, or moving to a new device. PocketWeb requires no account, subscription, API key, or hosted service.
+## Save, read, and share
 
-[Mobile screenshot](docs/mobile.png)
+1. **Save a page.** Paste a public URL and select **Save page**. Use **Save options** to include supported photos. The engine saves readable text from static pages and can include eligible images from the same site.
+2. **Find it later.** Add tags or move the page into a collection. Use Ctrl+K or Command+K to search titles and saved text. **Verify saved copy** checks whether the extracted text and expected assets are available offline.
+3. **Share or back up.** Use **Share collection → Download HTML** to make a standalone reading file. Export a `.pocketweb` package to move collections between libraries, or back up the whole library in Settings. **Import** also accepts local HTML and text files.
 
-## Everyday workflows
-
-- **Save a page.** Paste a public URL into **Page address** and choose **Save page**. Use **Save options** to include photos in your first save. After your first save, use **Save a page** in the toolbar. You can search the library by ingredient even when you are offline.
-- **Organize the library.** Create a collection and choose it when saving pages. Open a saved page’s menu to move it between collections, add tags, or archive it. Use the star to add a page to Favorites.
-- **Share a set of reading material.** Open a collection and choose **Share collection**, then **Download HTML**. Send the file through any channel you choose. Recipients can open, read, and search it directly in a browser. Share content you have permission to redistribute.
-- **Move or back up your reading.** Download a `.pocketweb` package from a collection or export the entire library in Settings. **Import** accepts those packages and local HTML and text files. The versioned package is documented in [architecture](docs/architecture.md).
-- **Check an offline copy.** Choose **Verify saved copy** from the page menu. **Offline ready** means the extracted text and expected saved assets are available. **Partial copy** indicates omissions in the capture.
-
-The interface supports English, Spanish, and Arabic with right-to-left layout. Press Ctrl+K or Command+K to search once you have saved a page.
+The interface is available in English, Spanish, and Arabic. Arabic uses a right-to-left layout.
 
 Version 0.1.1 removes built-in samples from existing libraries. Collections containing your own saved pages remain available, including collections with the original starter names.
 
@@ -65,4 +61,4 @@ The script builds for x64 with the crates.io lockfile in `tools/windows` and wri
 
 [Architecture and capture limits](docs/architecture.md) · [Product comparison and validation](docs/validation.md)
 
-The MIT license covers the PocketWeb implementation. The bundled font and dependency notices are included in the installer. Saved and imported content retains its original rights and attribution.
+[MIT license](LICENSE) covers the PocketWeb implementation. The installer includes notices for the bundled font and dependencies. Saved and imported content retains its original rights and attribution.

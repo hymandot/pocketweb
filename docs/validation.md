@@ -8,11 +8,11 @@
 | Raindrop.io | Bookmark organization, sharing, and rich search. Its Pro plan includes full-text search, permanent copies, and cloud backups. [Raindrop.io Pro](https://raindrop.io/pro) | Search and archiving live on the device. Share files travel through the sender’s existing channels. |
 | SingleFile | Browser extension and CLI that can save a faithful page copy as one HTML file. [SingleFile source and documentation](https://github.com/gildas-lormeau/SingleFile) | PocketWeb extracts a reading copy, indexes a personal library, and packages multiple related pages into a searchable file. |
 
-The MVP tests three product assumptions. Saving and finding a recipe again should take a few actions. Reading should survive loss of a connection. A collection should be useful on a recipient’s first open in an ordinary browser. These are workflow goals and do not imply evidence of demand, adoption, or preference.
+The browser tests cover finding saved content, reopening the library offline, and sharing a collection as a standalone reading file. See the [end-to-end tests](../tests/library.e2e.mjs) for the fixtures and assertions.
 
 ## Workflow checks
 
-- Search the starter recipe by an ingredient in its saved body. Open the steps, mark the recipe finished, favorite it, and check persistence after a reload.
+- Start with an empty library, import a recipe, then search by an ingredient in its text. Open the recipe, mark it finished, and favorite it. Reload to check that the changes persist. A separate upgrade test checks that the old starter samples are removed and personal saves are kept.
 - Import a locally saved recipe into a new collection. Export HTML and open it in a fresh browser context with networking disabled. Search it and open its full text. Import the versioned package into a separate profile and check the restored collection.
 - Open the application at a mobile viewport, switch to Arabic, and check right-to-left layout without horizontal overflow. Reload offline and open a saved article.
 - Exercise the Rust server’s loopback restrictions, URL validation, private network rejection, policy checks, extraction, body limits, MIME checks, and static file boundaries.
