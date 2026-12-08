@@ -1,6 +1,6 @@
 # PocketWeb
 
-PocketWeb is a local reading library for web pages you want to keep. Save a recipe before a trip, file a how-to guide for later, or send a collection that opens in an ordinary browser without an account. PocketWeb uses a Rust capture engine and a TypeScript interface.
+PocketWeb saves readable copies of web pages in a local library. Organize snapshots into collections, read them offline, and export collections as portable library files or standalone HTML.
 
 ![An empty PocketWeb library with a field for saving the first page](docs/library.png)
 
@@ -17,8 +17,8 @@ The library starts empty and belongs to the browser profile used to open PocketW
 
 ## Everyday workflows
 
-- **Save a recipe.** Paste a public URL into **Page address** and choose **Save page**. Use **Save options** to include photos in your first save. After your first save, use **Save a page** in the toolbar. You can search the library by ingredient even when you are offline.
-- **Plan a trip.** Create a collection and choose it when saving pages. Open a saved page’s menu to move it between collections, add tags, or archive it. Use the star to add a page to Favorites.
+- **Save a page.** Paste a public URL into **Page address** and choose **Save page**. Use **Save options** to include photos in your first save. After your first save, use **Save a page** in the toolbar. You can search the library by ingredient even when you are offline.
+- **Organize the library.** Create a collection and choose it when saving pages. Open a saved page’s menu to move it between collections, add tags, or archive it. Use the star to add a page to Favorites.
 - **Share a set of reading material.** Open a collection and choose **Share collection**, then **Download HTML**. Send the file through any channel you choose. Recipients can open, read, and search it directly in a browser. Share content you have permission to redistribute.
 - **Move or back up your reading.** Download a `.pocketweb` package from a collection or export the entire library in Settings. **Import** accepts those packages and local HTML and text files. The versioned package is documented in [architecture](docs/architecture.md).
 - **Check an offline copy.** Choose **Verify saved copy** from the page menu. **Offline ready** means the extracted text and expected saved assets are available. **Partial copy** indicates omissions in the capture.
@@ -56,6 +56,10 @@ npm ci
 ```
 
 The script builds for x64 with the crates.io lockfile in `tools/windows` and writes the installer to `release/`. Pass `-InnoCompiler` if `ISCC.exe` is installed outside the default Inno Setup 6 directory. Windows CI tests the installed copy with Edge and uploads the installer artifact.
+
+## Architecture
+
+[`engine/`](engine) contains the Rust capture server and embeds the production interface. [`frontend/`](frontend) contains the TypeScript/Vite application, service worker, and browser-managed library storage. The engine retrieves public pages and extracts readable content, while the browser profile retains the library and available page assets for offline use. [`tools/windows/`](tools/windows) contains the Windows packaging scripts.
 
 ## Design and scope
 
